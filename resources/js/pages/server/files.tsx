@@ -1498,7 +1498,7 @@ export default function ServerFiles({
     const columns: Column<FileRow>[] = [
         {
             label: 'Name',
-            width: 'w-[42%]',
+            width: 'sm:w-[42%] w-[65%]',
             render: (entry) => {
                 const visual = fileVisual(entry);
                 const Icon = visual.icon;
@@ -1526,7 +1526,7 @@ export default function ServerFiles({
         },
         {
             label: 'Size',
-            width: 'w-[14%]',
+            width: 'sm:block w-[14%] hidden',
             render: (entry) => (
                 <span className="text-sm text-foreground">
                     {entry.kind === 'directory'
@@ -1537,7 +1537,7 @@ export default function ServerFiles({
         },
         {
             label: 'Permissions',
-            width: 'w-[14%]',
+            width: 'sm:block w-[14%] hidden',
             render: (entry) => (
                 <span className="font-mono text-sm text-muted-foreground">
                     {entry.permissions ?? '—'}
@@ -1546,7 +1546,7 @@ export default function ServerFiles({
         },
         {
             label: 'Last modified',
-            width: 'flex-1',
+            width: 'sm:block flex-1 hidden',
             render: (entry) => (
                 <span className="text-xs text-muted-foreground">
                     {formatTimestamp(entry.last_modified_at)}
