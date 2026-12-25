@@ -414,7 +414,7 @@ function ConsoleLineText({ text }: { text: string }) {
 				segmentOffset += segment.text.length;
 
 				return (
-					<span key={key} className={segment.className}>
+					<span key={key} className=`${segment.className} text-xs sm:text-sm`>
 						{segment.text}
 					</span>
 				);
